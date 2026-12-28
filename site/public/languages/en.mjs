@@ -224,7 +224,7 @@ export default {
   "Removendo…": "Removing…",
   "Salvo.": "Saved.",
   "{0} saiu.": "{0} was removed.",
-  "{0} saiu. Rotinas dela que continuam guardadas: {1}.": "{0} was removed. Their routines that are kept: {1}.",
+  "{0} saiu. Rotinas que continuam guardadas: {1}.": "{0} was removed. Routines that are kept: {1}.",
   "Papel": "Role",
   "Dono": "Owner",
   "Vê tudo e aprova": "Sees everything and approves",

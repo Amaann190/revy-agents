@@ -621,7 +621,7 @@ const removeWindow = sheetWindow('remove', tx('Removendo…'), async id => {
     sel = null; rascunho = null; // the draft of who left goes along
     const next = dados.pessoas.find(p => p.papel === 'dono') ?? dados.pessoas[0];
     if (next) escolher(next.id, true); else { elenco(); $('ficha').hidden = true; history.replaceState(null, '', '/pessoas'); }
-    mostrarAviso(d.routines ? tx`${nome} saiu. Rotinas dela que continuam guardadas: ${d.routines}.` : tx`${nome} saiu.`, { ms: 4000 });
+    mostrarAviso(d.routines ? tx`${nome} saiu. Rotinas que continuam guardadas: ${d.routines}.` : tx`${nome} saiu.`, { ms: 4000 });
   };
 });
 $('edit-open').addEventListener('click', () => {
